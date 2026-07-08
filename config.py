@@ -29,12 +29,13 @@ SLOT_STEP_HOURS = 1      # шаг сетки записи
 REMINDER_MINUTES_BEFORE = 60  # за сколько минут напомнить о визите
 
 # --- Услуги ----------------------------------------------------------------
-# key -> title / цена (₽) / длительность (мин)
+CURRENCY = "$"  # символ валюты (ставится перед суммой)
+# key -> title / цена / длительность (мин)
 SERVICES: dict[str, dict] = {
-    "haircut": {"title": "✂️ Стрижка", "price": 1500, "duration": 60},
-    "shave": {"title": "🪒 Бритьё", "price": 1000, "duration": 45},
-    "beard": {"title": "🧔 Уход за бородой", "price": 1200, "duration": 45},
-    "combo": {"title": "💈 Стрижка + борода", "price": 2400, "duration": 90},
+    "haircut": {"title": "Стрижка", "price": 35, "duration": 60},
+    "shave": {"title": "Бритьё", "price": 25, "duration": 45},
+    "beard": {"title": "Уход за бородой", "price": 30, "duration": 45},
+    "combo": {"title": "Стрижка + борода", "price": 55, "duration": 90},
 }
 
 # --- Мастера ---------------------------------------------------------------

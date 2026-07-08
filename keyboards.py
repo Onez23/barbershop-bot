@@ -38,7 +38,7 @@ def services_kb() -> InlineKeyboardMarkup:
     kb = InlineKeyboardBuilder()
     for key, svc in config.SERVICES.items():
         kb.button(
-            text=f"{svc['title']} — {svc['price']} ₽",
+            text=f"{svc['title']} — {config.CURRENCY}{svc['price']}",
             callback_data=SelectService(key=key),
         )
     kb.button(text="⬅️ Назад", callback_data=Menu(action="home"))

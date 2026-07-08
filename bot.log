@@ -1,0 +1,6 @@
+2026-07-08 18:16:37,509 | INFO | apscheduler.scheduler | Scheduler started
+2026-07-08 18:16:37,517 | INFO | apscheduler.scheduler | Added job "_send_reminder" to job store "default"
+2026-07-08 18:16:37,517 | INFO | reminders | Напоминание #1 запланировано на 2026-07-09 15:00:00+03:00
+2026-07-08 18:16:37,517 | INFO | barbershop-bot | Бот запущен. Ожидаю сообщения…
+2026-07-08 18:16:37,625 | INFO | aiogram.dispatcher | Start polling
+2026-07-08 18:16:37,742 | INFO | aiogram.dispatcher | Run polling for bot @FADE_ROOMbot id=8749495613 - 'FADE ROOM bot'
