@@ -1,0 +1,18 @@
+# Секреты
+.env
+
+# База данных
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# ОС / редакторы
+.DS_Store
+.idea/
+.vscode/
