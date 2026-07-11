@@ -4,6 +4,9 @@
 # База данных
 *.db
 
+# Логи
+*.log
+
 # Python
 __pycache__/
 *.py[cod]
